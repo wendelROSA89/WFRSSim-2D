@@ -1,0 +1,9 @@
+{
+  "appId": "com.dynasim.cartas2d",
+  "appName": "DynaSim 2D",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#070d17"
+  }
+}
